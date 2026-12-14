@@ -1,52 +1,85 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    ProcessEvent: 
-      $ref: "https://smart-data-models.github.io/dataModel.IndustrialProcess/ProcessEvent/model.yaml#/ProcessEvent"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.IndustrialProcess/ProcessEvent/swagger.yaml
 info:
-  description:  |
-    Schema for generic events in industrial processes
   title: ProcessEvent
-  version: "0.1.0"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - ProcessEvent
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.IndustrialProcess/ProcessEvent/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.IndustrialProcess/ProcessEvent/examples/example-normalized.jsonld"
+  description: Schema for generic events in industrial processes
+  version: 0.1.0
+externalDocs:
+  description: ProcessEvent data model
+  url: https://github.com/smart-data-models/dataModel.IndustrialProcess/tree/master/ProcessEvent
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getProcessEventEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - ProcessEvent
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/ProcessEvent'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.IndustrialProcess/ProcessEvent/examples/example.jsonld'
+                  value:
+                  - '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/incubated/refs/heads/smartmanufacturing-processindustry/SMARTMANUFACTURING/ProcessIndustry/context.jsonld
+                    id: urn:ngsi-ld:ProcessEvent:PlantZ:UnitProcessX:45612389
+                    type: ProcessEvent
+                    dateObserved: '2025-07-17T14:07:00Z'
+                    processName: unit_process_x
+                    heatNumber: 10001
+                    processEvent: heat_end
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.IndustrialProcess/ProcessEvent/examples/example-normalized.jsonld'
+                  value:
+                  - '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/incubated/refs/heads/smartmanufacturing-processindustry/SMARTMANUFACTURING/ProcessIndustry/context.jsonld
+                    id: urn:ngsi-ld:ProcessEvent:PlantZ:UnitProcessX:45612389
+                    type: ProcessEvent
+                    dateObserved:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2025-07-17T14:07:00Z'
+                    processName:
+                      type: Property
+                      value: unit_process_x
+                    heatNumber:
+                      type: Property
+                      value: 10001
+                    processEvent:
+                      type: Property
+                      value: heat_end
+components:
+  schemas:
+    ProcessEvent:
+      $ref: https://smart-data-models.github.io/dataModel.IndustrialProcess/ProcessEvent/model.yaml#/ProcessEvent

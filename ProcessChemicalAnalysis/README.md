@@ -9,7 +9,7 @@ Schema for chemical analyses from industrial processes
 These data models were developed in the project ALCHIMIA - Data and decentralized Artificial intelligence for a competitive and green European metallurgy industry. This project has received funding from the European Union’s Horizon 2020 research and innovation program under grant agreement No 101070046. See https://alchimia-project.eu/
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.IndustrialProcess/ProcessChemicalAnalysis/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.IndustrialProcess/ProcessChemicalAnalysis/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.IndustrialProcess/blob/master/ProcessChemicalAnalysis/doc/spec.md)
 
