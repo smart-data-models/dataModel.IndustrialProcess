@@ -20,3 +20,9 @@ The following entity types are available:
 You can raise an [issue](https://github.com/smart-data-models/dataModel.IndustrialProcess/issues) or submit your [PR](https://github.com/smart-data-models/dataModel.IndustrialProcess/pulls) on existing data models
 
 These data models were developed in the project ALCHIMIA - Data and decentralized Artificial intelligence for a competitive and green European metallurgy industry. This project has received funding from the European Union’s Horizon 2020 research and innovation program under grant agreement No 101070046. See https://alchimia-project.eu/
+
+### Stay up to date
+
+Get the latest updates on the data models on [smartdatamodels.org](https://smartdatamodels.org).
+
+Subscribe to the [newsletter](https://smartdatamodels.org/index.php/subscriptions-page/) to receive the updates by email.
